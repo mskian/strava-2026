@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+.pnpm-store/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+*.local

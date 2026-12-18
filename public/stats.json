@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-18",
+  "cycling": {
+    "count": 105,
+    "minutes": 8569,
+    "km": 3284,
+    "gain": 9901
+  },
+  "running": {
+    "count": 133,
+    "minutes": 4264,
+    "km": 683,
+    "gain": 2904
+  }
+}
