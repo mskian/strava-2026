@@ -16,7 +16,6 @@
     "react-dom": "^19.3.1"
   },
   "license": "MIT",
-  "packageManager": "pnpm@11.25.0",
   "devDependencies": {
     "vite": "^8.4.4",
     "@vitejs/plugin-react": "^6.3.1",
