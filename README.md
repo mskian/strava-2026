@@ -2,6 +2,8 @@
 
 A personal Strava year-to-date recap built with React 19, Vite 8, Tailwind CSS 4, TanStack Query and Lucide. It reads a public JSON snapshot. No Strava credentials, database or server functions are needed.
 
+> **Create Yours at: <https://milescape.mskian.com/>**  
+
 ## Quick start
 
 Use Node.js 24 and pnpm If you use Corepack, enable it and run pnpm from the project directory so it can read the packageManager field.
